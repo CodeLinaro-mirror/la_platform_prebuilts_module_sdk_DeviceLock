@@ -1,0 +1,10 @@
+// Signature format: 6.0
+// - style=java
+package android.devicelock {
+
+  public final class DeviceLockFrameworkInitializer {
+    method public static void registerServiceWrappers();
+  }
+
+}
+
